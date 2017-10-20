@@ -1,5 +1,7 @@
 This wiki lists the team names and contact emails for the course. Please edit and enter your team's details.
 
+(THIS WIKI IS WORLD READABLE, USE CAUTION)
+
 | Team Number | Name | Contact Email |
 | ----------- | ---- | ------------- |
 | 1           |  Team Rocket    |   rocket@oh.no |            |
