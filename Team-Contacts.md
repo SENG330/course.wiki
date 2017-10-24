@@ -6,7 +6,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | ----------- | ---- | ------------- |
 | 1           |  Team Rocket    |   rocket@oh.no |            |
 | 2           |      |               |
-| 3           |      |               |
+| 3           |     Doge              |
 | 4           |      |               |
 | 5           |      |               |
 | 6           |      |               |
