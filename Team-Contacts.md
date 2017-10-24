@@ -5,7 +5,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | Team Number | Name | Contact Email |
 | ----------- | ---- | ------------- |
 | 1           |  Team Rocket    |   rocket@oh.no |            |
-| 2           |  Budget Zipcar    |    budgetzipcar@gmail.com     |
+| 2           |      |               |
 | 3           |      |               |
 | 4           |      |               |
 | 5           |      |               |
@@ -16,4 +16,4 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 10          |      |               |
 | 11          |      |               |
 | 12          |      |               |
-| 14          |      |               |
+| 14          |   Budget Zipcar   |        budgetzipcar@gmail.com       |
