@@ -4,7 +4,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 
 | Team Number | Name | Contact Email |
 | ----------- | ---- | ------------- |
-| 1           |  Team Rocket    |   rocket@oh.no |            |
+| 1           |     |   |            |
 | 2           |   Ice People    |  icepeopleteam@gmail.com |
 | 3           |     Doge              |
 | 4           |    WhipVic     |    whipvic@gmail.com       |      
