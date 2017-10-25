@@ -7,7 +7,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 1           |  Team Rocket    |   rocket@oh.no |            |
 | 2           |      |               |
 | 3           |     Doge              |
-| 4           |      |               |
+| 4           |    WhipVic     |    whipvic@gmail.com       |      
 | 5           |      |               |
 | 6           |      |               |
 | 7           |      |               |
