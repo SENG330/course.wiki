@@ -12,7 +12,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 6           |      |               |
 | 7           |      |               |
 | 8           |      |               |
-| 9           |   Code Catz   |               |
+| 9           |   Code Catz   |           codecatz3309@gmail.com    |
 | 10          |      |               |
 | 11          |      |               |
 | 12          |      |               |
