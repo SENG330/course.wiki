@@ -10,7 +10,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 4           |    WhipVic     |    whipvic@gmail.com       |      
 | 5           |      |               |
 | 6           |      |               |
-| 7           |   UVic Car Rental    |   seng330team7@uvic.ca
+| 7           |   UVic Car Rental    |   seng330team7@gmail.ca
 | 8           |      |               |
 | 9           |   Code Catz   |           codecatz3309@gmail.com    |
 | 10          |      |               |
