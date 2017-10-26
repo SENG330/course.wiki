@@ -15,5 +15,5 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 9           |   Code Catz   |           codecatz3309@gmail.com    |
 | 10          |      |               |
 | 11          |      |               |
-| 12          |      |               |
+| 12          |   We Make Things   |        wemakethingsuvic@gmail.com       |
 | 14          |   Budget Zipcar   |        budgetzipcar@gmail.com       |
