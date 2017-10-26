@@ -11,7 +11,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 5           |      |               |
 | 6           |      |               |
 | 7           |   UVic Car Rental    |   seng330team7@gmail.ca
-| 8           |      |               |   seng330team8@gmail.ca
+| 8           |   The A Team   |               |   seng330team8@gmail.ca
 | 9           |   Code Catz   |           codecatz3309@gmail.com    |
 | 10          |      |               |
 | 11          |      |               |
