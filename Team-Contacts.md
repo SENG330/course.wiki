@@ -6,7 +6,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | ----------- | ---- | ------------- |
 | 1           |   WheelsOnMeals   |  alexsteel89@gmail.com |   
 | 1           |   HaltonO   |  om.halton@gmail.com |   
-| 1           |   Oliviazjj   |   | 
+| 1           |   Oliviazjj   |   oliviazjj@gmail.com| 
 | 1           |   Saucewagon   |   | 
 | 1           |   Hayley76   |   |  
 | 1           |   NoahPM   |   |              
