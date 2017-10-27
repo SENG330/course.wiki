@@ -13,7 +13,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 2           |   Ice People    |  icepeopleteam@gmail.com |
 | 3           |     Doge        |dogeteam3@gmail.com   |
 | 4           |    WhipVic     |    whipvic@gmail.com       |      
-| 5           |      |      team5icerinks@gmail.com         |
+| 5           |   Team 5   |      team5icerinks@gmail.com         |
 | 6           |      sealteam6        |       sealteam6uvic@gmail.com |
 | 7           |   UVic Car Rental    |   seng330team7@gmail.ca
 | 8           |   The A Team   |       seng330team8@gmail.ca        |   
