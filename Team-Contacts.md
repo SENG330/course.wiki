@@ -10,7 +10,7 @@ This wiki lists the team names and contact emails for the course. Please edit an
 | 3           |     Doge              |
 | 4           |    WhipVic     |    whipvic@gmail.com       |      
 | 5           |      |               |
-| 6           |      sealteam6        |       sealteam6uvic@gmail.com
+| 6           |      sealteam6        |       sealteam6uvic@gmail.com |
 | 7           |   UVic Car Rental    |   seng330team7@gmail.ca
 | 8           |   The A Team   |       seng330team8@gmail.ca        |   
 | 9           |   Code Catz   |           codecatz3309@gmail.com    |
