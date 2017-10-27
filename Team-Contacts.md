@@ -4,7 +4,8 @@ This wiki lists the team names and contact emails for the course. Please edit an
 
 | Team Number | Name | Contact Email |
 | ----------- | ---- | ------------- |
-| 1           |   WheelsOnMeals   |  alexsteel89@gmail.com |        
+| 1           |   WheelsOnMeals   |  alexsteel89@gmail.com |   
+| 1           |   HaltonO   |   |             
 | 2           |   Ice People    |  icepeopleteam@gmail.com |
 | 3           |     Doge        |dogeteam3@gmail.com   |
 | 4           |    WhipVic     |    whipvic@gmail.com       |      
