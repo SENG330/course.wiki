@@ -38,7 +38,7 @@ Refactor your current design in response to obvious risks identified by the othe
 | 9	|         12  |   3    | 
 | 11|   	Omar/12<sup>*</sup>  |   3    | 
 
-<sup>*</sup> - Present to Omar; listen to team 12 and ask questions there.
+<sup>*</sup> - Present to Omar; listen to team 12 and ask questions there. Team 12 - send docs to 9 and 11 please.
 
 # Seed Scenarios
 *(format: quality attribute, quality attribute scenario, response measure)*
