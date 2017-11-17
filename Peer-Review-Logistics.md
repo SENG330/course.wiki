@@ -41,3 +41,13 @@ Refactor your current design in response to obvious risks identified by the othe
 <sup>*</sup> - Present to Omar; listen to team 12 and ask questions there.
 
 # Seed Scenarios
+*(format: quality attribute, quality attribute scenario, response measure)*
+## Problem 1
+1. **Security** - Customers cannot double-book a car that was reserved by someone else. RM: this never happens.
+2. **Usability** - Customers can determine the location of the nearest drop-off spot. RM: within 1 minute on the web site.
+3. **Availability** - The web application does not go down. RM: more than 5 minutes every day. 
+
+## Problem 2
+
+## Problem 3
+
