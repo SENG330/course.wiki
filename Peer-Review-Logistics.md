@@ -1,0 +1,43 @@
+# Format
+
+## Before Tuesday Nov 21
+1. Send the other team your design docs. Since they are in Markdown in your private repo, the easiest thing to do is to "print" your wiki pages to PDF, and email those. Include all the elements of the M2 submission: design decisions, runtime diagram, and structural diagram. You do not need to include the allocation views.
+2. Print your 2 diagrams for presentation.
+3. Identify the presenter, lead questioner, and scribe (note-taker) for the 21st.
+
+## In-class
+*since time is tight, I will be strictly enforcing the schedule*
+
+12:20-12:30 - get together in groups with other team.
+
+12:30-12:35 - The first listed team will walkthru their design in ~5 mins. Explain both diagrams and any key patterns you are using (the design rationale is a good guide). The second team listens (no interruptions except obvious clarifications).  
+
+12:35-12:50 - Second team uses the seed scenarios and pre-arranged questions to probe design decisions and critique (note: not criticize) the other design, following the [ARID concepts](https://github.com/SENG330-17/course/blob/master/lectures/arid.md) presented earlier.
+
+12:50-12:55 - float/changeover time
+
+12:55-1:00 - team 2 presents
+
+1:00 - 1:15 - team 1 questions team 2
+
+## After class
+Follow [M3 deliverables](https://github.com/SENG330-17/course/blob/master/project.md#3-peer-design-review-with-another-team-15) and prepare a single wiki page outlining your findings.
+
+Refactor your current design in response to obvious risks identified by the other team.
+
+# Teams
+(lookup emails on [Team Contacts](https://github.com/SENG330-17/course/wiki/Team-Contacts).)
+
+| First Team | Second Team | Problem # |
+|------------|----------------|---------|
+| 1	|         3  |    3   | 
+| 2	|         5  |    2   | 
+| 4	|         7  |    1   | 
+| 6	|         10  |    2   | 
+| 8	|         14  |   1    | 
+| 9	|         12  |   3    | 
+| 11|   	Omar/12<sup>*</sup>  |   3    | 
+
+<sup>*</sup> - Present to Omar; listen to team 12 and ask questions there.
+
+# Seed Scenarios
