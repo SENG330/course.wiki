@@ -1,7 +1,7 @@
 # Format
 
 ## Before Tuesday Nov 21
-1. Send [the other team](https://github.com/SENG330-17/course/wiki/Peer-Review-Logistics#teams) (see below) your design docs. Since they are in Markdown in your private repo, the easiest thing to do is to "print" your wiki pages to PDF, and email those. Include all the elements of the M2 submission: design decisions, runtime diagram, and structural diagram. You do not need to include the allocation views.
+1. Send [the other team](https://github.com/SENG330-17/course/wiki/Peer-Review-Logistics#teams) (see below) your design docs. Since they are in Markdown in your private repo, the easiest thing to do is to "print" your wiki pages to PDF, and email those. Include these elements of the M2 submission: design decisions, runtime diagram, and structural diagram. You do not need to include the allocation views.
 2. Print your 2 diagrams for presentation.
 3. Identify the presenter, lead questioner, and scribe (note-taker) for the 21st.
 
