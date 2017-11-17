@@ -6,19 +6,19 @@
 3. Identify the presenter, lead questioner, and scribe (note-taker) for the 21st.
 
 ## In-class
-*since time is tight, I will be strictly enforcing the schedule*
+*since time is tight, I will be strictly enforcing the schedule.*
 
 12:20-12:30 - get together in groups with other team.
 
 12:30-12:35 - The first listed team will walkthru their design in ~5 mins. Explain both diagrams and any key patterns you are using (the design rationale is a good guide). The second team listens (no interruptions except obvious clarifications).  
 
-12:35-12:50 - Second team uses the seed scenarios and pre-arranged questions to probe design decisions and critique (note: not criticize) the other design, following the [ARID concepts](https://github.com/SENG330-17/course/blob/master/lectures/arid.md) presented earlier.
+12:35-12:50 - Second team uses the [seed scenarios](https://github.com/SENG330-17/course/wiki/Peer-Review-Logistics#seed-scenarios) and pre-arranged questions to probe design decisions and critique (note: not criticize) the other design, following the [ARID concepts](https://github.com/SENG330-17/course/blob/master/lectures/arid.md) presented earlier.
 
 12:50-12:55 - float/changeover time
 
-12:55-1:00 - team 2 presents
+12:55-1:00 - second team presents
 
-1:00 - 1:15 - team 1 questions team 2
+1:00 - 1:15 - first team questions second team
 
 ## After class
 Follow [M3 deliverables](https://github.com/SENG330-17/course/blob/master/project.md#3-peer-design-review-with-another-team-15) and prepare a single wiki page outlining your findings.
