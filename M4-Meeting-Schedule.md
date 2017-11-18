@@ -1,7 +1,7 @@
 | Day | Time | Team |
 |-----|------|------|
 | Tue Nov 28 | 12h30 | 1 - Alexander Steel|
-| Tue Nov 28 | 13h00 | | 6 - Jared Foulds |
+| Tue Nov 28 | 13h00 | 6 - Jared Foulds |
 | Wed Nov 29 | 12h30 | 8 - Robert Petrov |
 | Wed Nov 29 | 13h00 | 12 - James Gayfer|
 
