@@ -44,10 +44,15 @@ Refactor your current design in response to obvious risks identified by the othe
 *(format: quality attribute, quality attribute scenario, response measure)*
 ## Problem 1
 1. **Security** - Customers cannot double-book a car that was reserved by someone else. RM: this never happens.
-2. **Usability** - Customers can determine the location of the nearest drop-off spot. RM: within 1 minute on the web site.
+2. **Modularity** - A new type of car can be added to the app. RM: within 2 days.
 3. **Availability** - The web application does not go down. RM: more than 5 minutes every day. 
 
 ## Problem 2
+1. **Modularity** - A new user group type (e.g. SchoolGroup) can be added. RM: within 2 days.
+2. **Performance** - Rink calendar is able to calculate free time. RM: in under 30s.
+3. **Security** - Only Managers can cancel rink bookings, not other users. RM: at any time.
 
 ## Problem 3
-
+1. **Modularity** - New event types can be added. RM: within 2 days.
+2. **Security** - Customer event data is not able to be accessed except by company staff. RM: never.
+3. **Integratability** - New connections to temp agencies can be added. RM: within 1 week, using a JSON API.
