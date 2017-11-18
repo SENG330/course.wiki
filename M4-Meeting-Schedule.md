@@ -7,6 +7,9 @@
 
 
 Other possibilities: 
+
 11h00-16h00 Wednesday
+
 9h00-11h00 Thursday
+
 13h30-17h00 Thursday
