@@ -4,7 +4,7 @@
 | Tue Nov 28 | 13h00 | 6 - Jared Foulds |
 | Wed Nov 29 | 12h30 | 8 - Robert Petrov |
 | Wed Nov 29 | 13h00 | 12 - James Gayfer|
-
+| Th Nov 30 | 16h00 | 5 |
 
 Other possibilities: 
 
