@@ -8,6 +8,7 @@
 | Team 6 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-6?branch=master&token=eef4fc564311681a95504138abcd8686c5eb5444)](https://bettercodehub.com/)|
 | Team 7 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team_7?branch=master&token=38f095352439a6a9f851460c240e7b87da25ddef)](https://bettercodehub.com/)|
 | Team 8 |[![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-8?branch=master&token=c8a6c7f8a10d54983857bad4dd81ad5e0b98da3d)](https://bettercodehub.com/)|
+| Team 9 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-9?branch=master&token=73662a701b947256479266334ffeb93fd98cac09)](https://bettercodehub.com/)|
 | Team 10 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-10?branch=master&token=caa6cb5ab468f574d078bc335fe914dab9011512)](https://bettercodehub.com/) |
 | Team 11 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-11?branch=master&token=af659c1e39e54340d4c9972cb3fb8cb441ed43ab)](https://bettercodehub.com/) |
 | Team 12 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-12?branch=master&token=a03c21b9d79520f86dd71a08a7c2899f499c62ef)](https://bettercodehub.com/)|
