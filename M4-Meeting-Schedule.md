@@ -9,6 +9,8 @@
 | Th Nov 30 | 16h00 | 5 |
 | Th Nov 30 | 14h30 | 2 |
 | Th Nov 30 | 14h00 | 7 |
+| Th Nov 30 | 15h30 | 3 |
+
 Other possibilities: 
 
 11h00-16h00 Wednesday
