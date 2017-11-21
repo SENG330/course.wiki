@@ -1,0 +1,4 @@
+| Team Name | Badge |
+|-----|--------|
+| Team 10 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-10?branch=master&token=caa6cb5ab468f574d078bc335fe914dab9011512)](https://bettercodehub.com/) |
+| Team 11 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-11?branch=master&token=af659c1e39e54340d4c9972cb3fb8cb441ed43ab)](https://bettercodehub.com/) |
