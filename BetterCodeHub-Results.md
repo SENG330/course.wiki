@@ -1,5 +1,6 @@
 | Team Name | Badge |
 |-----|--------|
+| Team 2| [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-2?branch=master&token=c8bd6cf137aae0a13e6ec459a6d2e9f88c387637)](https://bettercodehub.com/)| 
 | Team 10 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-10?branch=master&token=caa6cb5ab468f574d078bc335fe914dab9011512)](https://bettercodehub.com/) |
 | Team 11 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-11?branch=master&token=af659c1e39e54340d4c9972cb3fb8cb441ed43ab)](https://bettercodehub.com/) |
 |Team 14 | [![BCH compliance](https://bettercodehub.com/edge/badge/SENG330-17/project-team-14?branch=master&token=04f36c38484d842c5c2ba1977dddc3555d6f69ff)](https://bettercodehub.com/)|
