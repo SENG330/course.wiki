@@ -7,6 +7,7 @@
 | Th Nov 30 | 13h30 | 4 |
 | Th Nov 30 | 10h30 | 9 |
 | Th Nov 30 | 16h00 | 5 |
+| Th Nov 30 | 14h30 | 2
 
 Other possibilities: 
 
