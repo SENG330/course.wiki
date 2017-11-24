@@ -1,3 +1,5 @@
+Meetings will be in ECS 467 unless told otherwise. 
+
 | Day | Time | Team |
 |-----|------|------|
 | Tue Nov 28 | 12h30 | 1 |
@@ -11,6 +13,10 @@
 | Th Nov 30 | 14h30 | 2 |
 | Th Nov 30 | 14h00 | 7 |
 | Th Nov 30 | 15h30 | 3 |
+
+Unscheduled: 
+* 14
+* 11
 
 Other possibilities: 
 
