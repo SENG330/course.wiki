@@ -16,9 +16,6 @@ Meetings will be in ECS 467 unless told otherwise.
 | Th Nov 30 | 14h00 | 7 |
 | Th Nov 30 | 15h30 | 3 |
 
-Unscheduled: 
-* 14
-
 Other possibilities: 
 
 11h00-16h00 Wednesday
