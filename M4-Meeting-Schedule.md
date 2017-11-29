@@ -7,8 +7,8 @@ Meetings will be in ECS 467 unless told otherwise.
 | Wed Nov 29 | 11h30 | 10 |
 | Wed Nov 29 | 12h30 | 8  |
 | Wed Nov 29 | 13h00 | 12 |
-| Wed Nov 29 | 15h30 | 14 |
 | Wed Nov 29 | 14h30 | 1 |
+| Wed Nov 29 | 15h30 | 14 |
 | Th Nov 30 | 10h30 | 9 |
 | Th Nov 30 | 13h30 | 4 |
 | Th Nov 30 | 14h00 | 7 |
